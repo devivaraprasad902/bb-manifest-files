@@ -1,4 +1,3 @@
-# Create a Kubernetes ResourceQuota to limit CPU and memory in a namespace
 apiVersion: v1
 kind: ResourceQuota
 metadata:
@@ -6,12 +5,11 @@ metadata:
   namespace: default
 spec:
   hard:
-    requests.cpu: "2"
-    requests.memory: "4Gi"
-    limits.cpu: "4"
-    limits.memory: "8Gi"
-    pods: "10"
+    requests.cpu: "7"
+    requests.memory: "14Gi"
+    limits.cpu: "13"
+    limits.memory: "26Gi"
+    pods: "13"
     configmaps: "5"
     secrets: "5"
     persistentvolumeclaims: "5"
-    

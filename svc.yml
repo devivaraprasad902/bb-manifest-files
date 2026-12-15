@@ -8,21 +8,22 @@ spec:
   selector:
     app: myapp
   ports:
-    - protocol: TCP
+    - name: http
+      protocol: TCP
       port: 80
-      targetPort: 8080
-
+      targetPort: 80
 ---
 apiVersion: v1
 kind: Service
 metadata:
-  name: myapp-headless
+  name: mysqldb
   namespace: default
 spec:
   clusterIP: None
   selector:
     app: db
   ports:
-    - protocol: TCP
+    - name: mysql
+      protocol: TCP
       port: 3306
       targetPort: 3306
