@@ -36,6 +36,7 @@ spec:
           volumeMounts:
             - name: myvolume
               mountPath: /var/lib/mysql
+              subPath: mysql-data
   volumeClaimTemplates:
     - metadata:
         name: myvolume
